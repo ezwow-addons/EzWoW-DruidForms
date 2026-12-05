@@ -104,6 +104,7 @@ local function showDonatePopup()
         donateBox = CreateFrame("Frame", "EzWoWDruidFormsDonate", UIParent, "BackdropTemplate")
         donateBox:SetSize(390, 116)
         donateBox:SetPoint("CENTER", UIParent, "CENTER", 0, 120)
+        donateBox:EnableMouse(true)   -- a click on the drawn box stays on it
         UIKit:ApplyBackdrop(donateBox)
         donateBox:SetBackdropColor(S().bgPrimary[1], S().bgPrimary[2], S().bgPrimary[3], 0.98)
         donateBox:SetBackdropBorderColor(rgba(S().accent))

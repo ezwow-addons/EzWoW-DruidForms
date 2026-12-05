@@ -1047,6 +1047,9 @@ local function createWheel()
         strip:SetPoint(c[1], wheelArea, c[2], c[3], c[4])
         strip:SetPoint(c[5], wheelArea, c[6], c[7], c[8])
         strip:EnableMouse(true)
+        -- only "the mouse came in" is needed: clicks go through to what is under
+        -- the mouse (the strips are not drawn; 2026-12-03 mouse rule)
+        if strip.SetMouseClickEnabled then strip:SetMouseClickEnabled(false) end
         strip:SetFrameRef("area", wheelArea)
         strip:SetAttribute("_onenter", [[ self:GetFrameRef("area"):SetAttribute("moved", true) ]])
     end
