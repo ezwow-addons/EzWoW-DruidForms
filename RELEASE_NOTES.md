@@ -1,9 +1,7 @@
-# v1.0.26
+# v1.0.27
 
 ### 한국어
-
-- 공유 기록을 EzWoW 채널에서 주고받고, 대량 기록을 여러 프레임에 나눠 처리합니다.
+- 변신 설정과 언어 선택 메뉴의 디자인을 통일했습니다.
 
 ### English
-
-- Shared records now use the EzWoW channel, and large record batches are processed over multiple frames.
+- Updated the styling of the shapeshift settings and language menu.
