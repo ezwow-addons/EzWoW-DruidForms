@@ -1272,6 +1272,7 @@ local function buildMenu()
     ns.UIKit:ApplyBackdrop(menu, 1, 1)
     menu:SetBackdropColor(ns.Style.bgPrimary[1], ns.Style.bgPrimary[2], ns.Style.bgPrimary[3], 0.98)
     menu:SetBackdropBorderColor(rgba(ns.Style.accent))
+    if ns.Skin then ns.Skin.Card(menu) end
     menu:SetWidth(MENU_W)
     menu.widgets = ns.BuildChoiceWidgets(menu, MENU_FONTS, 14)
     menu.more = menu:CreateFontString(nil, "OVERLAY", MENU_FONTS.header)

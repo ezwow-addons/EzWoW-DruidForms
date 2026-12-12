@@ -108,6 +108,7 @@ local function showDonatePopup()
         UIKit:ApplyBackdrop(donateBox)
         donateBox:SetBackdropColor(S().bgPrimary[1], S().bgPrimary[2], S().bgPrimary[3], 0.98)
         donateBox:SetBackdropBorderColor(rgba(S().accent))
+        if ns.Skin then ns.Skin.Window(donateBox) end
         donateBox.label = donateBox:CreateFontString(nil, "OVERLAY", "GameFontNormal")
         donateBox.label:SetPoint("TOP", 0, -14)
         donateBox.label:SetTextColor(rgba(S().accent))
@@ -155,6 +156,7 @@ function ns:ToggleOptions()
     UIKit:ApplyBackdrop(configFrame, 1, 1)
     configFrame:SetBackdropColor(rgba(S().bgPrimary))
     configFrame:SetBackdropBorderColor(rgba(S().border))
+    if ns.Skin then ns.Skin.Window(configFrame) end
     configFrame:SetScript("OnHide", function() if capture then capture:Hide() end end)
 
     local top = UIKit:CreateHeader(configFrame, ns.TITLE)
